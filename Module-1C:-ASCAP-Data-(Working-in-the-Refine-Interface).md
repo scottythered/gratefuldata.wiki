@@ -23,3 +23,5 @@ You may have noticed that our original record number (222) doesn't match our new
 * _FRANKLIN'S TOWER_, an alternate form of the established record FRANKLIN S TOWER (ROLL AWAY THE DEW)
 
 These two situations serve as lessons in (a) the limitations of the work the Refine software can perform, as well as (b) the need for providing totally unique metadata to prevent cases such as this. For the moment, we will move on, simply recognizing the limitations of the data which we have acquired, fixing what we can later on.
+
+Next >
