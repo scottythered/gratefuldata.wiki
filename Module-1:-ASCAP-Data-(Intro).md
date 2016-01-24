@@ -6,7 +6,7 @@ Before we can start, you'll need to download the data yourself. (See the README 
 
 Clicking on Jerry's name will bring you to his ASCAP repertory of 220 cataloged songs. Each song is a record with pieces of metadata attached. A button in the top righthand corner will allow us to download all records -- click it.
 
-![ASCAP](https://farm2.staticflickr.com/1713/24557783606_b5b52ed2e7_b.jpg)
+![ASCAP-2](https://farm2.staticflickr.com/1713/24557783606_b5b52ed2e7_b.jpg)
 
 ASCAP will ask you for a name, an email, and a reason why you want this data. Fill in your contact information and put down the reason as "Educational purposes."
 
