@@ -16,4 +16,4 @@ Refine will automatically begin to parse the data, and will show you what your p
 
 When you are satisfied with the parse settings, give your project a name and click 'Create Project'.
 
-Next
+Next >
