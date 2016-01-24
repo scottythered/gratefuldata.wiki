@@ -1,0 +1,3 @@
+Open Refine (formerly Google Refine) is a powerful tool for working with messy data, including tools for cleaning, transforming it from one format into another, extending it with web services, and linking to databases. Version 2.5, released in 2011 (when it was still called Google Refine), is the current stable version. Beta version 2.6 (branded as Open Refine) is available on GitHub, but has not been updated since 2013.
+
+For the sake of clarity, this tutorial will refer to the software as Refine.
