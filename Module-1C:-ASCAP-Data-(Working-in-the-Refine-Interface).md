@@ -15,3 +15,8 @@ Now under 'Show As', we'll click on *Records*.
 ![Mod1](https://farm2.staticflickr.com/1489/24477110382_ed654c1f9d_o.png)
 
 Now, all of the data for each song is tethered to each other. This is important so that we don't lose the contextual metadata for each 'record'.
+
+You may have noticed that our original record number (222) doesn't match our new record number in Refine (213). What happened? Well couple of things, both within and out of our control. The Garcia repertory includes 10 identically labelled works, entitled TWILIGHT ZONE CUES -- [musical cues and stings the band wrote and performed for the 1985 TV reboot] (http://www.allmusic.com/album/twilight-zone-vol-1-mw0001050745). Blank down has, well, blanked those identically titled records. Additionally, ASCAP's data download has in fact given us two more song records which do not exist in the ACE directory: _SLIPKNOT_ (an alternate spelling of the established record SLIP KNOT) and _FRANKLIN'S TOWER_ (an alternate form of the established record FRANKLIN S TOWER (ROLL AWAY THE DEW)).
+
+
+which really serves as lessons in providing unique metadata as well as the limitations of the Refine software
