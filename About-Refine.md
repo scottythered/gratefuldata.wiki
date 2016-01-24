@@ -15,3 +15,5 @@ Refine runs on port 3333 of your browser, so once the program is started, you sh
 ![Refine2](https://farm2.staticflickr.com/1465/24489528601_760fe8cc9f_b.jpg)
 
 As shown above, the start screen will allow you to create projects from known sources of information and file types, continue working on past projects, and import projects exported by others.
+
+Ready to get our hands dirty? [Our data is strong and it pushes us onwards...] (https://github.com/scottythered/gratefuldata/wiki/Module-1A:-ASCAP-Data-(Intro))
