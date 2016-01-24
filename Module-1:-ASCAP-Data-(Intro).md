@@ -8,8 +8,6 @@ Clicking on Jerry's name will bring you to his ASCAP repertory of 220 cataloged 
 
 ![ASCAP-2](https://farm2.staticflickr.com/1713/24557783606_b5b52ed2e7_b.jpg)
 
-ASCAP will ask you for a name, an email, and a reason why you want this data. Fill in your contact information and put down the reason as "Educational purposes."
+ASCAP will ask you for a name, an email, and a reason why you want this data. Fill in your contact information and put down the reason as "Educational purposes." Momentarily, you will receive an email with the data attached as a comma-separated values (CSV) file.
 
-![ASCAP](https://farm2.staticflickr.com/1641/24501854651_d609404175_o.jpg)
-
-Momentarily, you will receive an email with the data attached as a comma-separated values (CSV) file.
+Next
