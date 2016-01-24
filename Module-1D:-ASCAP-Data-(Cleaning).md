@@ -1,6 +1,6 @@
-## Let's start cleaning!
+## Data Transformations
 
-The first thing we're going to do is change the values in the RoleType column to actual words. In the column drop down, select: Edit Cells > Transform.
+The first thing we're going to do is change the values in the RoleType column to actual words. In the column drop down, select: *Edit Cells* > *Transform*.
 
 ![MOD1](https://farm2.staticflickr.com/1599/24292846020_4e96498d93_o.png)
 
@@ -20,6 +20,8 @@ Now let's try turning 'P' into Publisher:
 
 What happened? Refine can't distinguish between the solo 'P' and the P at the end of 'ASCAP'. So this won't work. Luckily, there's another way.
 
+## Facets
+
 The core of Refine’s power lies in its use of *Facets*. Facets allow you to take a macro-level look at a large amount of data by counting individual pieces of column data and grouping them. Let’s try it out: on the RoleType column, click the drop-down and go to Facets. Since these categories are going to be a form of text, choose Text Facet.
 
 ![Mod1](https://farm2.staticflickr.com/1562/24507174241_b8ca5f056c_o.png)
@@ -28,4 +30,26 @@ Our facet now tells us how many times each of the unique values appear within th
 
 ![Mod1](https://farm2.staticflickr.com/1704/24563400496_faf32813b1_o.png)
 
-In the text box, remove 'P' and type 'Publisher'. Click apply. The text is now transformed.
+In the text box, remove 'P' and type 'Publisher'. Click apply. The text is now transformed; don't forget to close the RoleType facet.
+
+## Copying Data
+
+Let's try using facets to move data around. First, let's create two new columns. On the Column dropdown menu, select *Edit Column* > *Add Column Based on This Column*. Keep the Expression section completely empty, and add two new columns named 'Writers' and 'Publishers'.
+
+![Mod1](https://farm2.staticflickr.com/1628/24565049316_5c6f250010_o.png)
+
+(While we're at it, the 'Notes' column is completely empty and can be removed -- select *Edit Column* > *Remove This Column*.)
+
+Next, we will need to change the view from 'Show As Records' to 'Show As Rows'. Then, open a Text Facet on 'RoleType'. Click the 'Writer' heading, which will turn orange. The data in the window will now be limited to those match that value in the 'RoleType' column:
+
+![Mod1](https://farm2.staticflickr.com/1539/24565277726_12eff06ce6_o.png)
+
+Next, we will copy the data from the 'Name' column that corresponds to Writer in 'RoleType'. On the column dropdown for 'Writers', select *Edit Cells* > *Transform* and enter:
+
+    cells['Name'].value
+
+![Mod1](https://farm2.staticflickr.com/1700/24483242472_66394d6368_o.png)
+
+Change 'Shares' column to 'Total Controlled By ASCAP'
+
+![Mod1](https://farm2.staticflickr.com/1523/24223351319_d8d874edce_o.png)
