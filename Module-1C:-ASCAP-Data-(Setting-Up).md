@@ -50,4 +50,4 @@ You have now changed all headings in that record. Close the 'Title' text facet a
 
 Once these are changed, we can Blank Down the 'Title' column with confidence. We are now back to 222 records.
 
-Next >
+[Next >](https://github.com/scottythered/gratefuldata/wiki/Module-1D:-ASCAP-Data-(Cleaning))
