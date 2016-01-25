@@ -22,11 +22,11 @@ What happened? Refine can't distinguish between the solo 'P' and the P at the en
 
 ## Facets
 
-The core of Refine’s power lies in its use of *Facets*. Facets allow you to take a macro-level look at a large amount of data by counting individual pieces of column data and grouping them. Let’s try it out: on the RoleType column, click the drop-down and go to Facets. Since these categories are going to be a form of text, choose Text Facet.
+As we saw in fixing the Twilight Zone records, the core of Refine’s power lies in its use of *Facets*. On the RoleType column, click the drop-down and go to Facets. Since these categories are going to be a form of text, choose Text Facet.
 
 ![Mod1](https://farm2.staticflickr.com/1562/24507174241_b8ca5f056c_o.png)
 
-Our facet now tells us how many times each of the unique values appear within that column. Now hover your mouse over the 'P' value int he facet -- you will see a couple of options appear next to it, including 'Edit'. Click on Edit.
+Our facet now tells us how many times each of the unique values appear within that column. Once again, hover your mouse over the 'P' value in the facet -- you will see options appear next to it. Click on Edit.
 
 ![Mod1](https://farm2.staticflickr.com/1704/24563400496_faf32813b1_o.png)
 
