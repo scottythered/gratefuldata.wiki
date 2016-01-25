@@ -16,12 +16,20 @@ Now under 'Show As', we'll click on *Records*.
 
 Now, all of the data for each song is tethered to each other. This is important so that we don't lose the contextual metadata for each 'record'.
 
-You may have noticed that our original record number (222) doesn't match our new record number in Refine (213). What happened? Well couple of things, both within and out of our control. The Garcia repertory includes 10 identically labelled works, entitled TWILIGHT ZONE CUES -- [musical cues and stings the band wrote and performed for the 1985 TV reboot] (http://www.allmusic.com/album/twilight-zone-vol-1-mw0001050745). Blank down has, well, blanked those identically titled records. Additionally, ASCAP's data download has in fact given us two more song records which do not exist in the ACE directory:
+You may have noticed that our original record number (222) doesn't match our new record number in Refine (213). What happened? Well couple of things, both within and out of our control. The Garcia repertory includes 10 identically labelled works, entitled TWILIGHT ZONE CUES (THE) -- [musical cues and stings the band wrote and performed for the 1985 TV reboot] (http://www.allmusic.com/album/twilight-zone-vol-1-mw0001050745). Blank down has, well, blanked those identically titled records. Additionally, ASCAP's data download has in fact given us two more song records which do not exist in the ACE directory:
 
 * _SLIPKNOT_, an alternate spelling of the established record SLIP KNOT, and
 
 * _FRANKLIN'S TOWER_, an alternate form of the established record FRANKLIN S TOWER (ROLL AWAY THE DEW)
 
-These two situations serve as lessons in (a) the limitations of the work the Refine software can perform, as well as (b) the need for providing totally unique metadata to prevent cases such as this. For the moment, we will move on, simply recognizing the limitations of the data which we have acquired, fixing what we can later on.
+These two situations serve as lessons in (a) the limitations of the work the Refine software can perform, as well as (b) the need for providing totally unique metadata to prevent cases such as this.
+
+### Fixing the 'Twilight Zone' Records
+
+We can't do much about the two songs which do not exist in the ACE directory, but we can slightly remedy the issue with the Twilight Zone records. First, we need to undo what we did. This is a very easy process: click the 'Undo/Redo' tab next to the 'Facet/Filter' tab on the upper lefthand side of the Refine interface. The tab logs every change you make to the data, no matter how miniscule. Click on log entry 0 ('Create Project'), which will take us to before anything was done to the data.
+
+![Mod1](https://farm2.staticflickr.com/1595/23967308223_2f2a82310a_o.png)
+
+
 
 Next >
