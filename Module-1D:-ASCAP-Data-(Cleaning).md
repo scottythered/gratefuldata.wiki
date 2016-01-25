@@ -40,16 +40,22 @@ Let's try using facets to move data around. First, let's create two new columns.
 
 (While we're at it, the 'Notes' column is completely empty and can be removed -- select *Edit Column* > *Remove This Column*.)
 
-Next, we will need to change the view from 'Show As Records' to 'Show As Rows'. Then, open a Text Facet on 'RoleType'. Click the 'Writer' heading, which will turn orange. The data in the window will now be limited to those match that value in the 'RoleType' column:
+Next, we will need to change the view from 'Show As Records' to 'Show As Rows'.
+
+Then, open a Text Facet on 'RoleType'. Click the 'Writer' heading, which will turn orange. The data in the window will now be limited to those match that value in the 'RoleType' column:
 
 ![Mod1](https://farm2.staticflickr.com/1539/24565277726_12eff06ce6_o.png)
 
-Next, we will copy the data from the 'Name' column that corresponds to Writer in 'RoleType'. On the column dropdown for 'Writers', select *Edit Cells* > *Transform* and enter:
+Next, we will copy the data from the 'Name' column that corresponds to Writer in 'RoleType'. On the column dropdown for 'Writers', select *Edit Cells* > *Transform* and enter the following GREL expression:
 
     cells['Name'].value
 
 ![Mod1](https://farm2.staticflickr.com/1700/24483242472_66394d6368_o.png)
 
-Change 'Shares' column to 'Total Controlled By ASCAP'
+Back in the 'RoleType' facet, click on 'Publisher' and repeat the same GREL expression on the new 'Publishers' column. You should now have two columns with data pulled in from the 'Name' column; the columns 'RoleType' and 'Name' can be removed.
 
-![Mod1](https://farm2.staticflickr.com/1523/24223351319_d8d874edce_o.png)
+## Collapsing Data
+
+Because we removed 'Name' column, we lost the cells with "Total Controlled By ASCAP" next to the values in the 'Shares' column. We'll remedy this by changing the name of the 'Shares' column to 'Total Shares Controlled By ASCAP'. In the column's dropdown, select *Edit Column* > *Rename Column* and enter the new name.
+
+Next, change the view from 'Show As Rows' back to 'Show As Records'.
