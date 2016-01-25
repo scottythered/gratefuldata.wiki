@@ -63,3 +63,13 @@ First, let's change the view from 'Show As Rows' back to 'Show As Records'. Beca
 Most of the blank cells we need to clear up are under 'Writers' and 'Publishers'. For both of these columns, we are going to go to their respective dropdown boxes and select *Edit Cells* > *Join Multi-Valued Cells*. Refine will ask for a separator between metadata values; while some use commas, I tend to prefer a double pipe (||) because it's a character sequence that doesn't usually come up in data or metadata.
 
 ![Mod1](https://farm2.staticflickr.com/1603/24593216265_bcf34a3de4_o.png)
+
+Once both are collapsed, your Refine data should look something like this:
+
+![Mod1](https://farm2.staticflickr.com/1495/24225508539_cc3b1e2fbd_o.png)
+
+To pull apart the data in the 'Writers' or 'Publishers' columns, you simply go to the column's dropdown box and select *Edit Cells* > *Split Multi-Valued Cells*, using the double-pipe as the separator.
+
+Congratulations! You have just cleaned a dataset.
+
+Next >
