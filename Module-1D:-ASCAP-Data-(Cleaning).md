@@ -56,6 +56,10 @@ Back in the 'RoleType' facet, click on 'Publisher' and repeat the same GREL expr
 
 ## Collapsing Data
 
-Because we removed 'Name' column, we lost the cells with "Total Controlled By ASCAP" next to the values in the 'Shares' column. We'll remedy this by changing the name of the 'Shares' column to 'Total Shares Controlled By ASCAP'. In the column's dropdown, select *Edit Column* > *Rename Column* and enter the new name.
+Our data is getting cleaner, but each record still has a lot of blank cells. These can be cleared up by collapsing records.
 
-Next, change the view from 'Show As Rows' back to 'Show As Records'.
+First, let's change the view from 'Show As Rows' back to 'Show As Records'. Because we removed 'Name' column, we lost the cells with "Total Controlled By ASCAP" next to the values in the 'Shares' column. We'll simplify this by changing the name of the 'Shares' column to 'Total Shares Controlled By ASCAP'. In the column's dropdown, select *Edit Column* > *Rename Column* and enter the new name. There should now be four named columns: 'Title', 'Total Shares Controlled By ASCAP', 'Writers', and 'Publishers'.
+
+Most of the blank cells we need to clear up are under 'Writers' and 'Publishers'. For both of these columns, we are going to go to their respective dropdown boxes and select *Edit Cells* > *Join Multi-Valued Cells*. Refine will ask for a separator between metadata values; while some use commas, I tend to prefer a double pipe (||) because it's a character sequence that doesn't usually come up in data or metadata.
+
+![Mod1](https://farm2.staticflickr.com/1603/24593216265_bcf34a3de4_o.png)
