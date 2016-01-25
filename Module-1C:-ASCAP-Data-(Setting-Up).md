@@ -34,7 +34,7 @@ In the dropdown menu for the first column ('All'), select *Facet* > *Facet By St
 
 ![Mod1](https://farm2.staticflickr.com/1666/24568138596_ca8723e0d0_o.png)
 
-In Refine, facets allow you to take a macro-level look at a large amount of data by counting individual pieces of column data and grouping them. In our star facet box, click on 'true'.
+In Refine, facets allow you to take a macro-level look at a large amount of data by counting individual pieces of column data and grouping them. If we click on 'true' in our star facet window, the data that appears will be isolated to only rows that have been starred.
 
 ![Mod1](https://farm2.staticflickr.com/1551/24594287925_948bd75170_o.png)
 
