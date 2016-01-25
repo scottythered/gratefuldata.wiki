@@ -28,7 +28,9 @@ These two situations serve as lessons in (a) the limitations of the work the Ref
 
 We can't do much about the two songs which do not exist in the ACE directory, but we can slightly remedy the issue with the Twilight Zone records. First, we need to undo what we did. This is a very easy process: click the 'Undo/Redo' tab next to the 'Facet/Filter' tab on the upper lefthand side of the Refine interface. The tab logs every change you make to the data, no matter how miniscule. Click on log entry 0 ('Create Project'), which will take us to before anything was done to the data.
 
-![Mod1](https://farm2.staticflickr.com/1595/23967308223_2f2a82310a_o.png)
+The first step is to isolate the records we want to work on. Click on the white dropdown box in the column header of 'Title' and select *Text Filter*. The Refine interface will be limited to the column data that matches what we enter here. Type in "TWILIGHT ZONE CUES (THE).
+
+![Mod1](https://farm2.staticflickr.com/1496/24594287955_507d82bbe7_o.png)
 
 
 
