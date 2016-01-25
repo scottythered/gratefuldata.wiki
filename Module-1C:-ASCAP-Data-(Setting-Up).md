@@ -34,7 +34,7 @@ In the dropdown menu for the first column ('All'), select *Facet* > *Facet By St
 
 ![Mod1](https://farm2.staticflickr.com/1666/24568138596_ca8723e0d0_o.png)
 
-In the next section, we will go over facets and how they work in depth, but for now, click on 'True'.
+In Refine, facets allow you to take a macro-level look at a large amount of data by counting individual pieces of column data and grouping them. In our star facet box, click on 'true'.
 
 ![Mod1](https://farm2.staticflickr.com/1551/24594287925_948bd75170_o.png)
 
@@ -42,7 +42,7 @@ On the dropdown for 'Title', select *Facet* > *Text Facet*.
 
 ![Mod1](https://farm2.staticflickr.com/1568/24512028771_bb22636134_o.png)
 
-In the 'Title' facet, hover over the TWILIGHT ZONE heading, and you will see the options *Edit* and *Include* appear. Click on edit, and change the heading to "TWILIGHT ZONE CUES (THE) (1)". Click Apply.
+Facets can also allow you to edit large amounts of data. We'll go over this again in the next section, but for now, hover over the TWILIGHT ZONE heading in the facet window. The options *Edit* and *Include* will appear. Click on Edit, and in the text box that appears, change the heading to "TWILIGHT ZONE CUES (THE) (1)". Click Apply.
 
 ![Mod1](https://farm2.staticflickr.com/1639/24226525079_c07b55d6f1_o.png)
 
