@@ -16,22 +16,38 @@ Now under 'Show As', we'll click on *Records*.
 
 Now, all of the data for each song is tethered to each other. This is important so that we don't lose the contextual metadata for each 'record'.
 
-You may have noticed that our original record number (222) doesn't match our new record number in Refine (213). What happened? Well couple of things, both within and out of our control. The Garcia repertory includes 10 identically labelled works, entitled TWILIGHT ZONE CUES (THE) -- [musical cues and stings the band wrote and performed for the 1985 TV reboot] (http://www.allmusic.com/album/twilight-zone-vol-1-mw0001050745). Blank down has, well, blanked those identically titled records. Additionally, ASCAP's data download has in fact given us two more song records which do not exist in the ACE directory:
+You may have noticed that our original record number (222) doesn't match our new record number in Refine (213). What happened? The Garcia repertory includes 10 identically labelled works, entitled TWILIGHT ZONE CUES (THE) -- [musical cues and stings the band wrote and performed for the 1985 TV reboot] (http://www.allmusic.com/album/twilight-zone-vol-1-mw0001050745). Blank down has, well, blanked those identically titled records. This situation serves as a lesson in (a) the limitations of the work the Refine software can perform, as well as (b) the need for providing totally unique metadata to prevent cases such as this.
 
-* _SLIPKNOT_, an alternate spelling of the established record SLIP KNOT, and
+### Let's Fix the 'Twilight Zone' Records
 
-* _FRANKLIN'S TOWER_, an alternate form of the established record FRANKLIN S TOWER (ROLL AWAY THE DEW)
+We can slightly remedy this issue with the Twilight Zone records. First, we need to undo the Blank Down. This is a very easy process: click the 'Undo/Redo' tab next to the 'Facet/Filter' tab on the upper lefthand side of the Refine interface. The tab logs every change you make to the data, no matter how miniscule. Click on log entry 0 ('Create Project'), which will take us to before anything was done to the data.
 
-These two situations serve as lessons in (a) the limitations of the work the Refine software can perform, as well as (b) the need for providing totally unique metadata to prevent cases such as this.
-
-### Fixing the 'Twilight Zone' Records
-
-We can't do much about the two songs which do not exist in the ACE directory, but we can slightly remedy the issue with the Twilight Zone records. First, we need to undo what we did. This is a very easy process: click the 'Undo/Redo' tab next to the 'Facet/Filter' tab on the upper lefthand side of the Refine interface. The tab logs every change you make to the data, no matter how miniscule. Click on log entry 0 ('Create Project'), which will take us to before anything was done to the data.
-
-The first step is to isolate the records we want to work on. Click on the white dropdown box in the column header of 'Title' and select *Text Filter*. The Refine interface will be limited to the column data that matches what we enter here. Type in "TWILIGHT ZONE CUES (THE).
+The first step is to isolate the records we want to work on. Click on the white dropdown box in the column header of 'Title' and select *Text Filter*. The Refine interface will be limited to the column data that matches what we enter here. Type in "TWILIGHT ZONE CUES (THE)".
 
 ![Mod1](https://farm2.staticflickr.com/1496/24594287955_507d82bbe7_o.png)
 
+You may have noticed that each row in the Refine interface begins with Star and Flag icons. Beginning with row 1235, click on the star icons, stopping at row 1242. We have starred all rows of the first of 10 Twilight Zone Cues records. (Note that each record begins with the row that contains the ASCAP share.)
 
+![Mod1](https://farm2.staticflickr.com/1627/23967487613_45443135e0_o.png)
+
+In the dropdown menu for the first column ('All'), select *Facet* > *Facet By Star*.
+
+![Mod1](https://farm2.staticflickr.com/1666/24568138596_ca8723e0d0_o.png)
+
+In the next section, we will go over facets and how they work in depth, but for now, click on 'True'.
+
+![Mod1](https://farm2.staticflickr.com/1551/24594287925_948bd75170_o.png)
+
+On the dropdown for 'Title', select *Facet* > *Text Facet*.
+
+![Mod1](https://farm2.staticflickr.com/1568/24512028771_bb22636134_o.png)
+
+In the 'Title' facet, hover over the TWILIGHT ZONE heading, and you will see the options *Edit* and *Include* appear. Click on edit, and change the heading to "TWILIGHT ZONE CUES (THE) (1)". Click Apply.
+
+![Mod1](https://farm2.staticflickr.com/1639/24226525079_c07b55d6f1_o.png)
+
+You have now changed all headings in that record. Close the 'Title' text facet and un-star the rows you just changed. Repeat the process until you have changed the rest of the records to "TWILIGHT ZONE CUES (THE) (2)" through "TWILIGHT ZONE CUES (THE) (10)".
+
+Once these are changed, we can Blank Down the 'Title' column with confidence. We are now back to 222 records.
 
 Next >
