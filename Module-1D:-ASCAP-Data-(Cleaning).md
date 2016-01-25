@@ -72,4 +72,4 @@ To pull apart the data in the 'Writers' or 'Publishers' columns, you simply go t
 
 Congratulations! You have just cleaned a dataset.
 
-Next >
+[Next >](https://github.com/scottythered/gratefuldata/wiki/Module-1E:-Synthesizing-the-Cleaned-ASCAP-Data)
