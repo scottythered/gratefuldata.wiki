@@ -1,10 +1,36 @@
 So, does this mean we're done? If you want, it could be. But I'm kind of picky, and I'm not ready to call it quits yet.
 
+## Clustering
 
+Earlier, I wrote that the power of Refine lies within its Facet capabilities. This was actually only partly true; the full power lies with Clustering, a tool you can access on facets.
+
+Clustering is Refine’s way of comparing the data in a column against itself to look for inconsistencies. Refine uses two methods (*Key Collision* and *Nearest Neighbor*) with different functions to look for inconsistencies in the data. These are a lot of fun to play around with, but for our purposes, we will stick with the default Cluster method, Key Collision/Fingerprint, which is designed to give as few false-positive results as possible.
+
+Let's start by separating the data in the 'Writers' column. Select *Edit Cells* > *Split Multi-Valued Cells* and tell Refine to look for the double-pipe.
+
+![Mod1](https://farm2.staticflickr.com/1652/24607296566_ddc41d34f3_z.jpg)
+
+Now create a Text Facet on the column. In the upper corner of the facet window, click the 'Cluster' button.
+
+![mod1](https://farm2.staticflickr.com/1570/24525125962_ca608c6249_b.jpg)
+
+The cluster that comes up should be blank. Why is this? It's because there aren't any overt inconsistencies between songwriter names, which means that ASCAP is using a fairly robust set of name authorities. *(Good for them!)*
+
+What happens if we close that facet and cluster a new one on 'Title'?
+
+![mod1](https://farm2.staticflickr.com/1554/24525310472_4d2a2eb764_b.jpg)
+
+![mod1](https://farm2.staticflickr.com/1521/24633661225_08ee991082_b.jpg)
+
+We are seeing inconsistencies between titles of song records -- titles that, in some cases, are probably the same song.
+
+Or are they?
 
 ## Enriching
 
-If you hang out long enough on ASCAP's ACE Repertory search, you'll notice there's a huge piece of information missing from data downloads. Each song in ASCAP's database is given a unique Work ID to differentiate it from other songs with the same (or similar) title. For some reason, this data intrinsic to ASCAP's database records is not available in the download. 
+If you hang out long enough on ASCAP's ACE Repertory search, you'll notice there's a huge piece of information missing from data downloads. Each song in ASCAP's database is given a unique Work ID to differentiate it from other songs with the same (or similar) title.
+
+For some reason, this data intrinsic to ASCAP's database records is not available in the download. Without this data, we could mistakenly assumed that *Slipknot* and *Slip Knot* needed to be folded into each other, when in fact they are (for whatever reason not detailed in the amount of data we were given) considered separate records. This missing data is vital to each record in the database.
 
 So let's add it.
 
