@@ -12,7 +12,7 @@ One of the files in the ZIP archive you downloaded for this project is called *A
 
 Let's install this project in your local Refine directory. From the Refine welcome screen, click on 'Import Project'. Choose the TAR file and click 'Import Project'. (Don't change the name.)
 
-![mod1](ttps://farm2.staticflickr.com/1536/24004953104_eac45cf255_b.jpg)
+![mod1](https://farm2.staticflickr.com/1536/24004953104_eac45cf255_b.jpg)
 
 Presto -- a new Refine project, containing song titles and work IDs. If we click on the Refine logo in the upper lefthand corner, we can see both projects living together peacefully.
 
@@ -36,6 +36,6 @@ A couple of things are happening here:
 
 Once applied, we should see our Work IDs now living in our cleaned ASCAP data.
 
-![mod1](ttps://farm2.staticflickr.com/1657/24265362459_b20c30f66f.jpg)
+![mod1](https://farm2.staticflickr.com/1657/24265362459_b20c30f66f.jpg)
 
 Next >
