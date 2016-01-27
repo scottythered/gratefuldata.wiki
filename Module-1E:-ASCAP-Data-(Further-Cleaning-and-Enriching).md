@@ -64,4 +64,4 @@ Once applied, we should see our Work IDs now living in our cleaned ASCAP data.
 
 ![mod1](https://farm2.staticflickr.com/1657/24265362459_b20c30f66f.jpg)
 
-End of Module 1. On to Module 2 >
+[Let's Wrap Up Module 1 >](https://github.com/scottythered/gratefuldata/wiki/Module-1F:-ASCAP-Data-(So-Now-What%3F))
