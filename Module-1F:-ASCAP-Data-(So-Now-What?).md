@@ -16,4 +16,4 @@ In summation, there's more to data cleaning and normalization than anal-retentiv
 
 End of Module 1.
 
-Module 2 >
+[Module 2 >](https://github.com/scottythered/gratefuldata/wiki/Module-2A:-IMDB-Data-(Intro))
