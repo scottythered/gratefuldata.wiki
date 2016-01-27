@@ -1,4 +1,4 @@
-In this module, we'll get a feel for working with the Refine interface by using data from the American Society of Composers, Authors and Publishers.
+In this module, we'll be getting a feel for working within the Refine interface. We'll do this by acquiring the songwriting data of Jerry Garcia from the American Society of Composers, Authors and Publishers.
 
 Before we can start, you'll need to download the data yourself. (See the README for more information why.) Head over to ASCAP's ACE Repertory Search. Under 'Writers', search for our old pal Jerry: *garcia jerome j*
 
