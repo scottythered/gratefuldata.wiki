@@ -103,3 +103,4 @@ Let's try parsing our data for writers. On the JSON column, select *Edit Column*
 
 Now let's do the same for Directors and Actors. When finished, you should have three columns of parsed data.
 
+Next >
