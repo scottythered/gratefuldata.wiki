@@ -10,4 +10,4 @@ The Internet Movie Database is one such source that really doesn't tie things up
 
 Note: the OMDB is not endorsed by or affiliated with IMDb. All of the content in their database is licensed under [CC-BY 4.0.](http://creativecommons.org/licenses/by/4.0/)
 
-Next >
+[Next >](https://github.com/scottythered/gratefuldata/wiki/Module-2B:-IMDB-Data-(Getting-Our-Hands-Dirty))
