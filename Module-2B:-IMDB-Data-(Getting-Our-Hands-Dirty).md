@@ -1,6 +1,52 @@
 In your ZIP package of tutorial data, there is a file labelled _IMDB-titles.txt_. The file contains 32 titles of works found in the IMDB that contain the words "Grateful Dead" in either the cast listings, titles, plot summaries, or other places. We will use this list as our starting point to acquire more data on each title.
 
-First, copy the contents of the text file. In Refine, start a new project, and select _Get data From Clipboard_. Paste the text file contents there.
+## Prepping the Data
 
-![Mod2](https://farm2.staticflickr.com/1587/24605840331_5d28c31c5d.jpg)
+First, copy the contents of the text file. In Refine, start a new project, and select _Get data From Clipboard_. Paste the text file contents there and create the project, called IMDB.
 
+![Mod2](https://farm2.staticflickr.com/1587/24605840331_f45918162e_b.jpg)
+
+One of the first things you should notice is that there is errant white space before and after some of the lines of data -- a common occurrence for data copied and pasted from different web sites and other textual sources. Luckily, there is a quick fix for this. On the column dropdown menu, select *Edit Cells* > *Common Transformations* > *Trim Leading and Trailing Whitespace*/
+
+![Mod2](https://farm2.staticflickr.com/1461/24673140056_bb25c85c9a_z.jpg)
+
+Now we should be good to go.
+
+## Calling Out For Data
+
+Now it's time for the good stuff. On the column of titles, go to the dropdown and select *Edit Column* > *Add Column By Fetching URLs*.
+
+![mod2](https://farm2.staticflickr.com/1646/24673140026_7da67460f2_z.jpg)
+
+To get the data out of the OMDB, we're going to create a GREL expression that uses the data in our title column as a search string, and will (hopefully) return our data formatted for the transmission.
+
+The request URL to get the data looks like this:
+
+    http://www.omdbapi.com/?t=[title]&y=&plot=short&r=json
+
+Let's break down what's going on here:
+
+1 *?t=[title]* is what we'll be focused on -- the actual title search.
+2 *&y=* is the year of the title in question, and since we don't have years, this will stay blank.
+3 *&plot=full* tells the API to give us the long-form of the stored plot metadata.
+4 *&r=json* is the other key command, telling hte API to return our results in JSON format. More on this later.
+
+Now that we know what the search will look like, we can build the GREL expression
+
+    'http://www.omdbapi.com/?t=' + escape(value, 'url') + '&y=&plot=full&r=json'
+
+The first and last part of the GREL expression are defined with single quotes, telling Refine that those won't change from search to search. Only the data in our column will change, represented by *value*. But because the title is being sent out as a URL, our title data needs to be encoded to URL so the API can understand it -- this is what *escape* is doing. When our data is encoded for URL, instead of:
+
+    Peyote to LSD: A Psychedelic Odyssey
+
+...Refine will actually be sending:
+
+    Peyote+to+LSD%3A+A+Psychedelic+Odyssey
+
+Once you have the GREL expression entered, you should see a preview of what Refine will send out:
+
+![mod2](https://farm2.staticflickr.com/1526/24605840211_bb96c8e2a7_b.jpg)
+
+If your window looks like this, click OK. Refine will send out to the API and retrieve the data. (This could take a while.) You should see a progress bar as it works:
+
+![mod2](https://farm2.staticflickr.com/1587/24605840121_0816d2e742_b.jpg)
