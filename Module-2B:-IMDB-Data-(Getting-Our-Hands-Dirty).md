@@ -69,4 +69,4 @@ Such is life when using the OMDB -- the data is good, but since it is scraped fr
 
 You should now be left with 25 rows to work with.
 
-[Next >]()
+[Next >](https://github.com/scottythered/gratefuldata/wiki/Module-2C:-IMDB-Data-(Parsing))
