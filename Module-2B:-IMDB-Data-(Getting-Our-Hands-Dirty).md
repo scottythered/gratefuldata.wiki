@@ -50,3 +50,44 @@ Once you have the GREL expression entered, you should see a preview of what Refi
 If your window looks like this, click OK. Refine will send out to the API and retrieve the data. (This could take a while.) You should see a progress bar as it works:
 
 ![mod2](https://farm2.staticflickr.com/1587/24605840121_0816d2e742_b.jpg)
+
+## Receiving
+
+When Refine is finished, your project should look like this:
+
+![mod2](https://farm2.staticflickr.com/1686/24072035304_d8afd505b4_z.jpg)
+
+This may look like a jumbled mess, but it isn't. This is the data returned as JSON. JSON stands for [Javascript Object Notation](http://www.json.org/), and is a data-interchange format that is easy for humans to read and easy for machines to parse. Most (if not all) APIs should be able to return queries in JSON format.
+
+Take a look at your data. You'll notice that some searches died:
+
+    {"Response":"False","Error":"Movie not found!"}
+
+Such is life when using the OMDB -- the data is good, but since it is scraped from IMDB, it isn't necessarily perfect. Let's remove the failed searches We'll star them as we did in the last module, and then in the _All_ column, we'll select *Facet* > *Facet By Star*. For all of the data that is TRUE for being starred, we'll return to the ALL column dropdown and select *Edit Rows* > *Remove All Matching Rows*.
+
+![Mod2](https://farm2.staticflickr.com/1507/24606682011_0c0b9c9645_b.jpg)
+
+You should now be left with 25 rows to work with.
+
+## Parsing
+
+So now that we have all this JSON data, how do we make it useful? We tell Refine to *parse* the data with this raw GREL expression:
+
+    value.parseJson()["element"]
+
+JSON is returned as an *array* of data. Unformatted JSON data looks messy, but when it's properly formatted, it looks like this:
+
+![Mod2](https://farm2.staticflickr.com/1512/24332522729_8361a56d8e_z.jpg)
+
+Each of those lines of the array represent a metadata *element* which has a data value. So, to parse out what language is spoken in each of each these visual works, we would use the GREL command
+
+    value.parseJson()["language"]
+
+Thus, the OMDB data is VERY uncomplicated. More complicated JSON would have more elements nested under each other. For example, asking the Google Maps API for data on the address of Rice University in Houston returns data nested like this:
+
+![mod2](https://farm2.staticflickr.com/1592/24700439155_e98a2a0ef6_z.jpg)
+
+To parse out the southwest latitude point of these coordinates, we would need to use a GREL command that searches all the way down to the element we want:
+
+    value.parseJson()["results"]["geometry"]["bounds"]["southwest"]["lat"]
+
