@@ -69,7 +69,7 @@ Such is life when using the OMDB -- the data is good, but since it is scraped fr
 
 You should now be left with 25 rows to work with.
 
-## Parsing
+## Parsing Basics
 
 So now that we have all this JSON data, how do we make it useful? We tell Refine to *parse* the data with this raw GREL expression:
 
@@ -81,7 +81,7 @@ JSON is returned as an *array* of data. Unformatted JSON data looks messy, but w
 
 Each of those lines of the array represent a metadata *element* which has a data value. So, to parse out what language is spoken in each of each these visual works, we would use the GREL command
 
-    value.parseJson()["language"]
+    value.parseJson()["Language"]
 
 Thus, the OMDB data is VERY uncomplicated. More complicated JSON would have more elements nested under each other. For example, asking the Google Maps API for data on the address of Rice University in Houston returns data nested like this:
 
@@ -90,4 +90,16 @@ Thus, the OMDB data is VERY uncomplicated. More complicated JSON would have more
 To parse out the southwest latitude point of these coordinates, we would need to use a GREL command that searches all the way down to the element we want:
 
     value.parseJson()["results"]["geometry"]["bounds"]["southwest"]["lat"]
+
+### Let's Parse
+
+Let's try parsing our data for writers. On the JSON column, select *Edit Column* > *Add Column Based on This Column*. Let's call the new column 'Writers' and use this GREL:
+
+    value.parseJson()["Writer"]
+
+![Mod2](https://farm2.staticflickr.com/1540/24332928399_b8314f0b9b_b.jpg)
+
+(Remember: parsing JSON elements is case-sensitive! make sure the element(s) matches what's in the data exactly.)
+
+Now let's do the same for Directors and Actors. When finished, you should have three columns of parsed data.
 
