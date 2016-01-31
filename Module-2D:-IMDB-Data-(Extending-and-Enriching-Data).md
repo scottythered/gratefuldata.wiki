@@ -98,7 +98,7 @@ The transform window should show any cell with an N-ER result putting a Wikipedi
 
 You can try using the name-entity recognition matching function on the Writer and Director data we parsed, but the real power of N-ER lies in its ability to analyze large amounts of text for recognized entities. On Dandelion's web site, users can try their [Entity Extraction demo](https://dandelion.eu/semantic-text/entity-extraction-demo/) with user-submitted text. Here is what happened when I entered the first two paragraphs of the Wikipedia article on _Workingman's Dead_ for analysis:
 
-!(mod2)[https://farm2.staticflickr.com/1691/24105182403_77e9a49958_b.jpg]
+![mod2](https://farm2.staticflickr.com/1691/24105182403_77e9a49958_b.jpg)
 
 To see the full power of N-ER on untagged data for yourself, try this:
 
