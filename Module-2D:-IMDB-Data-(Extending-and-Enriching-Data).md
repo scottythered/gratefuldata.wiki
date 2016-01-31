@@ -80,7 +80,7 @@ In another, sound technician Jimmy 'Coach' Armstrong (featured in the documentar
 
 ![mod2](https://farm2.staticflickr.com/1536/24435976130_c9624283c4_z.jpg)
 
-These results are a reminder that Name-Entity Recognition is imperfect, and requires human intervention. At the same time, remember that when we set up the dataTXT search, we left the 'Confidence' level at 0.6 -- which means if the N-ER extension and the dataTXT results are 60 percent sure that it has found the correct entity, it will automatically. Moving the Confidence level much higher will prevent these false-positives.
+These results are a reminder that Name-Entity Recognition is imperfect, and requires human intervention. At the same time, remember that when we set up the dataTXT search, we left the 'Confidence' level at 0.6 -- which means if the N-ER extension and the dataTXT results are 60 percent sure that it has found the correct entity, it will automatically select that as the correct entity. Moving the Confidence level much higher will prevent these false-positives.
 
 To remove false positive results, click on 'Choose New Match' for each cell, and then click on the 'Edit' button that appears in its corner. Like before, you call delete the entry and leave it blank, cancelling the match.
 
@@ -93,3 +93,17 @@ We're not done just yet. The 'dataTXT' column is itself ephemeral data -- we nee
 The transform window should show any cell with an N-ER result putting a Wikipedia link (standing in for a URI) into the new column.
 
 ![mod2](https://farm2.staticflickr.com/1572/24103598254_1dde3a089f_b.jpg)
+
+## Further Experimentation
+
+You can try using the name-entity recognition matching function on the Writer and Director data we parsed, but the real power of N-ER lies in its ability to analyze large amounts of text for recognized entities. On Dandelion's web site, users can try their [Entity Extraction demo](https://dandelion.eu/semantic-text/entity-extraction-demo/) with user-submitted text. Here is what happened when I entered the first two paragraphs of the Wikipedia article on _Workingman's Dead_ for analysis:
+
+!(mod2)[https://farm2.staticflickr.com/1691/24105182403_77e9a49958_b.jpg]
+
+To see the full power of N-ER on untagged data for yourself, try this:
+
+1) Parse the JSON column to move the Plot summary data to a new column.
+2) Set the N-ER match with either a high or low confidence rating.
+3) Click start and watch the tags fly.
+
+End of Module 2.
