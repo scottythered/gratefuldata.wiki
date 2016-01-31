@@ -1,4 +1,6 @@
+We've learned how to parse our data, and before that, we learned how to clean and normalize it. is that all we can do with our data?
 
+Of course not. There's always room for improvement. In this section, we're going to learn how to further normalize our data, as well as extend it. And we're going to do that by *reconciling* our data.
 
 ## Reconciliation
 
@@ -12,4 +14,28 @@ Nowadays, as libraries move toward linked data, the concept of an authorized for
 
 Right now, we have static data in the actor, director, and writer columns, so let's extend them by matching them to an external name registry and giving them permanent URIs.
 
-## 
+## Named Entity Recognition
+
+One would think that we would start with the *Reconciliation* function that can be found in the column dropdowns. Right? Well, not really. We're going to start by installing an open-source extension that will analyze our data using [named-entity recognition](https://en.wikipedia.org/wiki/Named-entity_recognition).
+
+Start by downloading the ZIP package found [here](http://software.freeyourmetadata.org/ner-extension/ner-extension.zip). Once downloaded, unzip it; you should find a folder entitled *named-entity-recognition*.
+
+Then, in the opening Refine window (remember, you can always get there by clicking on the Refine logo in the upper left), click on _Browse workspace directory_ in the lower lefthand corner.
+
+![mod2](https://farm2.staticflickr.com/1451/24349652449_635b6ac08a_z.jpg)
+
+This should open up the local folder on your hard drive where Refine data is stored. Here's what mine looks like:
+
+![mod2](https://farm2.staticflickr.com/1464/24623810421_09a0396359_z.jpg)
+
+If there isn't a folder called
+
+    extensions
+
+then create one. Put the folder from the ZIP file into this directory.
+
+![mod2](https://farm2.staticflickr.com/1703/24421791950_6f2e297365_z.jpg)
+
+You'll have to restart Refine to see the change take effect. Once you restart, you should see a new button in the upper righthand corner:
+
+![mod2](https://farm2.staticflickr.com/1696/24421876020_ca37a6ff3d_z.jpg)
