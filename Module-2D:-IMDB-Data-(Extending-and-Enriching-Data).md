@@ -50,15 +50,46 @@ Unfortunately, for most, you'll need a special API key to access the N-ER servic
 
 The easiest N-ER key to get is from Dandelion, formerly known as dataTXT. Click [here](https://dandelion.eu/semantic-text/entity-extraction-demo/) to see Dandelion's entity recognition in action. Otherwise, to get an access API, go [here](https://dandelion.eu/accounts/login/?next=/profile/dashboard/) and register for a free account. Once you register, you'll see a page with your *App ID* and *App Key* codes. Paste them into the N-ER window in Refine and click *Update*.
 
-Now we're ready to start reconciling.
+Now we're ready to start looking for Named Entities.
 
-## Reconciling
+## Reconciling N-Es
 
 The data we'll be reconciling is the Actor column we parsed from the JSON, so be sure all multi-value cells are split apart (the JSON data is separated with a comma). When you're ready, click the dropdown box and select *Extract Named Entities*.
 
 ![mod2](https://farm2.staticflickr.com/1446/24600234332_8727c73003_z.jpg)
 
-Select *dataTXT* in the *Extract* window. Since some of the JSON results included the data "N/A" for records without actors, the only change we'll make to the standard settings is to set the minimum length of words to analyze as 4 characters.
+Select *dataTXT* in the *Extract* window. Since some of the JSON results included the data "N/A" for records without actors, the only change we'll make to the standard settings is to set the minimum length of words to analyze as 4 characters. Click start. Reconciliation will run for a while. 
 
 ![mod2](https://farm2.staticflickr.com/1575/24090985243_d38b418493_z.jpg)
 
+When finished, you should see a new column next to the Actor data. This is the result of the process, where the extension has automatically analyzed your data, found (what it believes to be) the correct entity, and created a result that links to a Wikipedia page. For example, the N-ER has found correct records for Mickey Hart, Bruce Hornsby, and Jeff Chimenti. 
+
+![mod2](https://farm2.staticflickr.com/1483/24624783301_c58270e5f9.jpg)
+
+Clicking on Mickey's result takes us to his Wikipedia page:
+
+![mod2](https://farm2.staticflickr.com/1689/24091527013_29d01c77dc_z.jpg)
+
+(Note: Wikipedia should not be considered a permanent identifier for anything right now -- this is just an example.)
+
+Sometimes, this N-ER analysis works very well; other times, not so much. In this instance, the name of anthropologist Wade David has been split to two unrelated names. The problem here was most likely the three records in Wikipedia for people named Wade Davis:
+
+![mod2](https://farm2.staticflickr.com/1466/24090140424_1206f65b97.jpg)
+
+In another, sound technician Jimmy 'Coach' Armstrong (featured in the documentary *A Warehouse on Tchoupitoulas*) has been split to a subject and a name, likely because there is no Wikipedia page for him:
+
+![mod2](https://farm2.staticflickr.com/1536/24435976130_c9624283c4_z.jpg)
+
+These results are a reminder that Name-Entity Recognition is imperfect, and requires human intervention. At the same time, remember that when we set up the dataTXT search, we left the 'Confidence' level at 0.6 -- which means if the N-ER extension and the dataTXT results are 60 percent sure that it has found the correct entity, it will automatically. Moving the Confidence level much higher will prevent these false-positives.
+
+To remove false positive results, click on 'Choose New Match' for each cell, and then click on the 'Edit' button that appears in its corner. Like before, you call delete the entry and leave it blank, cancelling the match.
+
+![mod2](https://farm2.staticflickr.com/1512/24103475844_4b50f8fcb6_z.jpg)
+
+We're not done just yet. The 'dataTXT' column is itself ephemeral data -- we need to extract the links each match represents. When you've finished double-checking your matches and removing false positives, click on the dropdown for 'dataTXT' and add a column based on this column. Name the new column 'ActorIDs' and use this GREL expression:
+
+    cell.recon.match.id
+
+The transform window should show any cell with an N-ER result putting a Wikipedia link (standing in for a URI) into the new column.
+
+![mod2](https://farm2.staticflickr.com/1572/24103598254_1dde3a089f_b.jpg)
