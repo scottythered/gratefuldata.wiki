@@ -39,3 +39,26 @@ then create one. Put the folder from the ZIP file into this directory.
 You'll have to restart Refine to see the change take effect. Once you restart, you should see a new button in the upper righthand corner:
 
 ![mod2](https://farm2.staticflickr.com/1696/24421876020_ca37a6ff3d_z.jpg)
+
+Click the new button and select *Configure Services*. A new window will open with a selection of external N-ER services.
+
+![mod2](https://farm2.staticflickr.com/1452/24599696472_ed3e009f3b_z.jpg)
+
+Unfortunately, for most, you'll need a special API key to access the N-ER services. So let's get one.
+
+### dataTXT
+
+The easiest N-ER key to get is from Dandelion, formerly known as dataTXT. Click [here](https://dandelion.eu/semantic-text/entity-extraction-demo/) to see Dandelion's entity recognition in action. Otherwise, to get an access API, go [here](https://dandelion.eu/accounts/login/?next=/profile/dashboard/) and register for a free account. Once you register, you'll see a page with your *App ID* and *App Key* codes. Paste them into the N-ER window in Refine and click *Update*.
+
+Now we're ready to start reconciling.
+
+## Reconciling
+
+The data we'll be reconciling is the Actor column we parsed from the JSON, so be sure all multi-value cells are split apart (the JSON data is separated with a comma). When you're ready, click the dropdown box and select *Extract Named Entities*.
+
+![mod2](https://farm2.staticflickr.com/1446/24600234332_8727c73003_z.jpg)
+
+Select *dataTXT* in the *Extract* window. Since some of the JSON results included the data "N/A" for records without actors, the only change we'll make to the standard settings is to set the minimum length of words to analyze as 4 characters.
+
+![mod2](https://farm2.staticflickr.com/1575/24090985243_d38b418493_z.jpg)
+
