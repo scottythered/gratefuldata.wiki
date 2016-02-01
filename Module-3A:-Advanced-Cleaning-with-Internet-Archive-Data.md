@@ -11,11 +11,11 @@ RDF is written in XML.
 RDF is a part of the W3C's Semantic Web Activity.
 RDF is a W3C Recommendation from 10 February 2004.
 
-At it's most basic level, RDF expresses relationships between data, which can be encoded for computers in lots of different ways. The Wikipedia page uses the statement "The sky has the color blue" as a way to express an RDF statement :
+At it's most basic level, RDF expresses relationships between data, which can be encoded for computers in lots of different ways. The [Wikipedia page on RDF](https://en.wikipedia.org/wiki/Resource_Description_Framework) uses the statement "The sky has the color blue" as a way to express an RDF statement :
 
 >a subject denoting "the sky"
-a predicate denoting "has"
-and an object denoting "the color blue"
+>a predicate denoting "has"
+>and an object denoting "the color blue"
 
 The Simple Knowledge Organization System (SKOS) is an RDF vocabulary for representing semi-formal Knowledge Organization Systems (KOSs), such as thesauri, taxonomies, classification schemes and subject heading lists. SKOS was designed to provide a low-cost migration path for porting existing information to the Semantic Web. It can be used on its own, or in combination with more-formal (ie, more complicated) hierarchical languages such as the Web Ontology Language (OWL).
 
