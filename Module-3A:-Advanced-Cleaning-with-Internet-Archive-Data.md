@@ -70,4 +70,4 @@ Here is what a single piece of SKOS-encoded data looks like:
 
 The entire SKOS-RDF file is avaialable in the ZIP download of this tutorial, named *dead-dates-skos.rdf*.
 
-Next >
+[Next >](https://github.com/scottythered/gratefuldata/wiki/Module-3B:-Advanced-Cleaning-with-Internet-Archive-Data-(Cont'd))
