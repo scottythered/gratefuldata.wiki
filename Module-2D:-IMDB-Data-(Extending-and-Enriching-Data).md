@@ -107,3 +107,5 @@ To see the full power of N-ER on untagged data for yourself, try this:
 3) Click start and watch the tags fly.
 
 End of Module 2.
+
+[Begin Advanced Module >](https://github.com/scottythered/gratefuldata/wiki/Module-3A:-Advanced-Cleaning-with-Internet-Archive-Data)
