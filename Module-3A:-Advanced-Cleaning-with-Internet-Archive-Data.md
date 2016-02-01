@@ -26,7 +26,7 @@ and whose creator matched *Grateful Dead*. The resulting data (which can be foun
 
 So what is there for us to do with this data? We could upload it and facet on year to find out which years have the highest concentration of uploads... But we could just as easily look at the IA site and tell that as well.
 
-[mod3](x)
+[mod3](https://farm2.staticflickr.com/1451/24759369255_dea5f0150c_z.jpg)
 
 A data collection of this scale calls for something more involved and unique. What if we wanted to match the date values in our IA data to an outside source to see what percentage of known Dead touring dates are represented in the IA thus far?
 
@@ -55,8 +55,19 @@ Luckily, I had the ear of political science professor and Grateful Dead research
 
 Thanks to Joe's data, we could feasibly create a SKOS-RDF file that will create a known Concept class for each individual concert. Here are the parameters, based on the metadata provided:
 
-- skos:prefLabel -- 
+- skos:Concept: connected to a "dummy" URI (more about this in a second)
+- skos:prefLabel: short for "preferred label", this is what will be matched against the data;  this will be the date of the concert (formatted as YYYY-MM-DD)
+- skos:definition: here is where we will "define" the concept -- Venue, address (where available) and territory, written in a human-readable statement.
 
-It’s important to note here that we are using the reconciliation process in an almost completely different way. Our intention is not to match our data to get URIs -- we already know our data, and we know that no URIs exist for them (so there is no point to look for them). Instead, we are hoping to use the reconciliation process to automatically match our data to known headings, and change those that are incorrectly formatted. For this purpose, our URIs (seemingly) do not matter, and could just as easily be fake -- but more on that later.
+It's important to note here that we are using Refine's reconciliation process in a completely different way than it was intended. Our intention is not to extract URIs -- we already know that no URIs exist for them, so there is no point to look for them. For this purpose, URIs do not matter -- BUT, they are a part of the RDF schema, and need to be there. So for our purposes, the URIs linked to each concept are totally fake and useless. (This would change if we wanted to populate a publicly available database with unique, permanent URIs for each live performance -- *THEN* the URIs would matter.)
 
-Since we have no linked data out on the net to match against, we’re instead opting to put our SKOS data in the form of an RDF (resource description framework) file. Simply put, RDF is a way to conceptually describe information by making statements about relationships between resources. The reason we’re using an RDF file is out of necessity; not too long ago, a group of developers created an RDF extension for Refine, which will allow us to reconcile our data against a locally-created RDF file, instead of our nonexistent linked data.
+Here is what a single piece of SKOS-encoded data looks like:
+
+    <skos:Concept rdf:about="http://www.fakedomain.com/id/19650505">
+        <skos:prefLabel>1965-05-05</skos:prefLabel>
+	<skos:scopeNote>Magoo's Pizza Parlor, 635 Santa Cruz Avenue, Menlo Park, CA 94025</skos:scopeNote>
+    </skos:Concept>
+
+The entire SKOS-RDF file is avaialable in the ZIP download of this tutorial, named *dead-dates-skos.rdf*.
+
+Next >
