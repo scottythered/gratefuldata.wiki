@@ -68,6 +68,6 @@ Here is what a single piece of SKOS-encoded data looks like:
         <skos:scopeNote>Magoo's Pizza Parlor, 635 Santa Cruz Avenue, Menlo Park, CA 94025</skos:scopeNote>
     </skos:Concept>
 
-The entire SKOS-RDF file is avaialable in the ZIP download of this tutorial, named *dead-dates-skos.rdf*.
+Using the above template, the entire data file from Joe was encoded as a SKOS-RDF file. This file is available in the ZIP download of this tutorial, named *dead-dates-skos.rdf*. We will need it for the next part of the module.
 
 [Next >](https://github.com/scottythered/gratefuldata/wiki/Module-3B:-Advanced-Cleaning-with-Internet-Archive-Data-(Cont'd))
