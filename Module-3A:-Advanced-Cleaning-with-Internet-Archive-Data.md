@@ -65,7 +65,7 @@ Here is what a single piece of SKOS-encoded data looks like:
 
     <skos:Concept rdf:about="http://www.fakedomain.com/id/19650505">
         <skos:prefLabel>1965-05-05</skos:prefLabel>
-	<skos:scopeNote>Magoo's Pizza Parlor, 635 Santa Cruz Avenue, Menlo Park, CA 94025</skos:scopeNote>
+        <skos:scopeNote>Magoo's Pizza Parlor, 635 Santa Cruz Avenue, Menlo Park, CA 94025</skos:scopeNote>
     </skos:Concept>
 
 The entire SKOS-RDF file is avaialable in the ZIP download of this tutorial, named *dead-dates-skos.rdf*.
