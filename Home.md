@@ -6,4 +6,4 @@ Grateful Data isn't programming code (per se), but rather an online tutorial abo
 
 The program is broken up into three modules, the first being an introduction and the last being an advanced tutorial.
 
-[Ready? Better start soon, 'cause we got so much to do...](https://github.com/scottythered/gratefuldata/wiki/About-Refine)
+[Ready? Better start soon, 'cause we got so much to do...](https://github.com/scottythered/gratefuldata/wiki/About-Data-Cleaning-and-Normalization/)
