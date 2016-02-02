@@ -1,4 +1,4 @@
-If you've been able to work through the previous two modules, nice work. This module isn't necessary, but is recommended for people who are interested in more advanced data matching and cleaning.
+If you've been able to work through the previous two modules, nice work. This module isn't mandatory, but it is recommended for people who are interested in more advanced data matching and cleaning.
 
 As mentioned earlier, Refine’s reconciliation function was actually designed to match local data to external "linked data", so that URIs (uniform resource identifiers) could be pulled out and added to local data. URIs represent the “linked” part of Linked Data -- the most common form of a URI is a URL. By pulling URIs out of this process and adding it to data, Refine is adding an extra dimension to what was once static data.
 
@@ -24,7 +24,7 @@ So what is there for us to do with this data? We could upload it and facet on ye
 
 ![mod3](https://farm2.staticflickr.com/1451/24759369255_dea5f0150c_z.jpg)
 
-A data collection of this scale calls for something more involved and unique. What if we wanted to see what percentage of known Dead concerts are represented with recordings in the IA?
+A data collection of this scale calls for something more involved and unique. What if we wanted to see what percentage of known Dead concert dates are represented with recordings in the IA?
 
 Such a project would likely roll out thusly:
 
