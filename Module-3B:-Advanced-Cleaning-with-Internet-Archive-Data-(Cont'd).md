@@ -73,4 +73,4 @@ Click on the dropdown menu for the *Date* column and select *Reconcile* > *Start
 
 The reconciliation process may take a while. When it's finished, move onward.
 
-Next >
+[Next >](https://github.com/scottythered/gratefuldata/wiki/Module-3C:-Advanced-Cleaning-with-Internet-Archive-Data-(Cont'd))
