@@ -26,7 +26,7 @@ For the impatient, in a nutshell:
 
 >It was Deadheads at the Stanford lab who created the first links in the digital Deadhead network in the early 1970s, soon connecting via ARPANET to their fellow Dead freaks at the M.I.T. Media Lab in Boston, trading setlists and tapes and, in one case, selling pot. It was the first link in a chain that stretches unbroken through the BBS and Usenet eras to modern times. [...] Obsessively networked fans from flash-mobbing Beliebers to PBR-chugging Juggalos are now so common as to be passé, and they’re all just following a path blazed by the Dead and the ‘heads.
 
-2) Precisely because of this trailblazing, one can find a massive amount of Dead-related data on the web. In fact, the Internet Archive hosts an archive of 10,400 live Dead recordings that are open for anyone to stream, and in some cases, download. (More on that later.)
+2) Precisely *because* of this trailblazing, one can find a massive amount of Dead-related data on the web. In just one example, the Internet Archive hosts an archive of 10,400 live Dead recordings that are open for anyone to stream, and in some cases, download (along with the metadata associated with the audio files). (More on that later.)
 
 The broad conceptualizations of ["Big Data"](https://en.wikipedia.org/wiki/Big_data) more often than not refer to scientific and medical data -- and rightly so. At my [home institution](http://www.rice.edu/research.shtml), I've spoken to researchers whose work generates gigabytes of data within a matter of days. Given that these experiments run from months to years, that's a lot of data to wrangle with.
 
