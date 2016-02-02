@@ -33,7 +33,9 @@ A data collection of this scale calls for something more involved and unique. Wh
 Such a project would likely roll out thusly:
 
 1 Identify a baseline source of data on Grateful Dead concerts that we will use for the basis of our reconciliation.
+
 2 Using that source, match up the date values in our IA data and clean any errors or discrepancies using Refine.
+
 3 With the IA data cleaned, export the individual dates of represented concerts and do a final match-up in Excel.
 
 To get started, we'll need to find our baseline source of Grateful Dead concert data.
