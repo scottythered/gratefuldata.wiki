@@ -12,8 +12,8 @@ If we look at the description and title metadata, we can see why these IA shows 
 
     "Tuning '77" - an audio supercut of an entire year of the Grateful Dead tuning their instruments on stage
 
-Because these three don't fall into the purview of what we are trying to accomplish -- that is, matching live Dead concert dates to baseline data -- we are going to either flag or star these three rows for later removal.
+Because these three don't fall into the purview of what we are trying to accomplish -- that is, matching live Dead concert dates to baseline data -- we are going to flag (or star) these three rows so that we can discount them from our data later.
 
-Now that we've done one year together, feel free to experiment on other years. Or, if not, jump forward to see my results of this little experiment after cleaning all 30 years.
+Now that we've done one year together, feel free to experiment on other years. Or, if not, jump forward to see my results of this little experiment after cleaning all 30 years of dates.
 
 Next >
