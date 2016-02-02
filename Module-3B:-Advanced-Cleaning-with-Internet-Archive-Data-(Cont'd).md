@@ -71,6 +71,6 @@ Click on the dropdown menu for the *Date* column and select *Reconcile* > *Start
 
 ![mod3](https://farm2.staticflickr.com/1715/24644643712_7b6dfe87f0_z.jpg)
 
-The reconciliation process may take a while. Let it do its work.
+The reconciliation process may take a while. When it's finished, move onward.
 
 Next >
