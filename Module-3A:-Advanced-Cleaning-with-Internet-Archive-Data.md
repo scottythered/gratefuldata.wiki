@@ -36,7 +36,7 @@ Such a project would likely roll out thusly:
 
 2 Using that source, match up the date values in our IA data and clean any errors or discrepancies using Refine.
 
-3 With the IA data cleaned, export the individual dates of represented concerts and do a final match-up in Excel.
+3 With the IA data cleaned, export the unique dates of represented concerts and calculate a percentage of coverage.
 
 To get started, we'll need to find our baseline source of Grateful Dead concert data.
 
