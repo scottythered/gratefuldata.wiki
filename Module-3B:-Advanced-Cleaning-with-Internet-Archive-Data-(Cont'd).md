@@ -11,7 +11,7 @@ The RDF framework is leveraged by using different vocabularies to express relati
 
 The fundamental element of the SKOS vocabulary is the Concept. Concepts are the units of thought -- ideas, meanings, (categories of) objects, events, etc. -- which underlie many knowledge organization systems. SKOS introduces the class *skos:Concept*, which allows us to assert that a given resource is a concept by (1) finding (or creating) a URI to uniquely identify the concept, and (2) asserting that the resource connected to the URI is a skos:Concept.
 
-### "Wait, What Does Any of That Have to Do With Our Dead Data?"
+#### "Wait, What Does Any of That Have to Do With Our Dead Data?"
 
 Good question -- let's wrap it all up together: if we had structured data on Grateful Dead concert dates, we could take that data and convert it to an RDF file, which we could then use in Refine to reconcile against the known concert dates in the Inter Archive data download.
 
