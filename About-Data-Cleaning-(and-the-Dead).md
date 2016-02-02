@@ -28,10 +28,10 @@ For the impatient, in a nutshell:
 
 2) Precisely because of this trailblazing, one can find a massive amount of Dead-related data on the web. In fact, the Internet Archive hosts an archive of 10,400 live Dead recordings that are open for anyone to stream, and in some cases, download. (More on that later.)
 
-The broad conceptualizations of ["Big Data'](https://en.wikipedia.org/wiki/Big_data) more often than not refer to scientific and medical data -- and rightly so. At my [home institution](http://www.rice.edu/research.shtml), I've spoken to researchers whose work generates gigabytes of data within a matter of days -- and given that these experiements run from months to years, that's a lot of data to wrangle with.
+The broad conceptualizations of ["Big Data"](https://en.wikipedia.org/wiki/Big_data) more often than not refer to scientific and medical data -- and rightly so. At my [home institution](http://www.rice.edu/research.shtml), I've spoken to researchers whose work generates gigabytes of data within a matter of days. Given that these experiments run from months to years, that's a lot of data to wrangle with.
 
-But publicly available data is *not* limited to that of the sciences and medicines; the work being done in the [digital humanities](https://en.wikipedia.org/wiki/Digital_humanities) field shows there is much to be found in the intersection of data work and human culture.
-
-*Grateful Data* is a tutorial on the necessity of data normalization and enrichment. At the same time, it is also an example of how the humanities can enrich its work with the use of data processing. 
+But publicly available data is *not* limited to that of the sciences and medicines; the work being done in the [digital humanities](https://en.wikipedia.org/wiki/Digital_humanities) field shows there is much to be found in the intersection of data work and human culture. *Grateful Data* is a tutorial on the necessity of data normalization and enrichment. At the same time, it is also an example of how the humanities can enrich its work with the use of data processing. 
 
 [Next >](https://github.com/scottythered/gratefuldata/wiki/About-Refine)
+
+![mod0](https://farm2.staticflickr.com/1444/24753811386_66c8ac19a1_z.jpg)
