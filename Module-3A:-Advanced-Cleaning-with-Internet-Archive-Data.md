@@ -28,8 +28,14 @@ So what is there for us to do with this data? We could upload it and facet on ye
 
 ![mod3](https://farm2.staticflickr.com/1451/24759369255_dea5f0150c_z.jpg)
 
-A data collection of this scale calls for something more involved and unique. What if we wanted to match the date values in our IA data to an outside source to see what percentage of known Dead touring dates are represented in the IA thus far?
+A data collection of this scale calls for something more involved and unique. What if we wanted to see what percentage of known Dead concerts are represented with recordings in the IA?
 
-Before we can do a project like this, we need standardized data first, and some way to match it to our data.
+Such a project would likely roll out thusly:
+
+1 Identify a baseline source of data on Grateful Dead concerts that we will use for the basis of our reconciliation.
+2 Using that source, match up the date values in our IA data and clean any errors or discrepancies using Refine.
+3 With the IA data cleaned, export the individual dates of represented concerts and do a final match-up in Excel.
+
+To get started, we'll need to find our baseline source of Grateful Dead concert data.
 
 [Next >](https://github.com/scottythered/gratefuldata/wiki/Module-3B:-Advanced-Cleaning-with-Internet-Archive-Data-(Cont'd))
