@@ -52,12 +52,7 @@ In the window that shows up, select our SKOS RDF file from your local hard drive
 
 ![mod3](https://farm2.staticflickr.com/1600/24464167960_fcd2514f25_z.jpg)
 
-We're almost ready. Next, import your Internet Archive data (found in the file *IA-Data.csv*) to a new project in Refine.
-
-#### Note...
-When you import your Internet Archive data, make sure Refine has selected CSV as the interpreter. Otherwise, your data will import in bad ways.
-
-![mod3](https://farm2.staticflickr.com/1504/24135609173_f25910ee2a_z.jpg)
+We're almost ready. Next, import your Internet Archive data (found in the file *IA-Data.xlsx*) to a new project in Refine.
 
 ## Reconciling
 
