@@ -22,7 +22,7 @@ To understand the importance of the Grateful Dead in internet-land, I would high
 
 For the impatient, in a nutshell:
 
-1) Along with the rise of psychedelic experimentation, the band's embrace of a DIY ethos -- from developing its own sound gear to the eventual approval of fan distributing audience-recorded music from live shows -- had a palpable effect on the people whose work would form not only Silicon Valley, but the entire internet as know and use it today. Jarnow writes:
+1) Along with the rise of psychedelic experimentation, the band's embrace of a DIY ethos -- from developing its own sound gear to the allowance of fans to distribute audience-recorded music from live shows -- had a palpable effect on the people whose work would form not only Silicon Valley, but the entire internet as know and use it today. Jarnow writes:
 
 >It was Deadheads at the Stanford lab who created the first links in the digital Deadhead network in the early 1970s, soon connecting via ARPANET to their fellow Dead freaks at the M.I.T. Media Lab in Boston, trading setlists and tapes and, in one case, selling pot. It was the first link in a chain that stretches unbroken through the BBS and Usenet eras to modern times. [...] Obsessively networked fans from flash-mobbing Beliebers to PBR-chugging Juggalos are now so common as to be passé, and they’re all just following a path blazed by the Dead and the ‘heads.
 
