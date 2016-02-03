@@ -14,6 +14,10 @@ If we look at the description and title metadata, we can see why these IA shows 
 
 Because these three don't fall into the purview of what we are trying to accomplish -- that is, matching live Dead concert dates to baseline data -- we are going to flag (or star) these three rows so that we can discount them from our data later.
 
-Now that we've done one year together, feel free to experiment on other years. Or, if not, jump forward to see my results of this little experiment after cleaning all 30 years of dates.
+Now that we've done one year together, feel free to experiment on other years. Or, if not, read onward!
 
-Next >
+## Results
+
+After cleaning all 30 years of dates and flagging/removing the dates that turned out to be sound checks, studio outtakes, video shoots and so forth, I came up with 1,941 unique dates that matched data in the Internet Archive's collection. Our master SKOS-RDF file contains a total of 2,302 unique Dead concert dates, which puts the Internet Archive's coverage at roughly 84 percent. The remaining unmatched 361 dates mostly between 1965 to 1971, when Dead taping (both official and unofficial) wasn't as widespread as it would become.
+
+Still, keep in mind that these calculations only represent *some* kind of recording existing for a given date. It isn't meant to imply that the existing recordings are complete, nor does it imply that multiple shows were recorded if more than one exists for a single date. That being said, it's pretty incredible to be able to say that almost 85 percent of known tour dates for a single band are available in one place!
