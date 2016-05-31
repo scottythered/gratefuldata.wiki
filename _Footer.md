@@ -1,1 +1,0 @@
-![Steal Your Data](https://c6.staticflickr.com/8/7690/27307427221_c1e70ff1aa_z.jpg)
