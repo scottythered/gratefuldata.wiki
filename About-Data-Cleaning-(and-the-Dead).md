@@ -18,7 +18,7 @@ Ronald Cody. "Data Cleaning 101." Robert Wood Johnson Medical School, Piscataway
 
 ## Okay, So Why the Grateful Dead?
 
-To understand the importance of the Grateful Dead in internet-land, I would highly recommend the upcoming book [_Heads: a Biography of Psychedelic America_](http://www.amazon.com/Heads-A-Biography-Psychedelic-America/dp/0306822555) by Jesse Jarnow. Jarnow is also responsible for the swell _Wired_ article [_Call Them Hippies, But the Grateful Dead Were Tech Pioneers_](http://www.wired.com/2015/07/grateful-dead-fare-thee-well-tech-pioneers/).
+To understand the importance of the Grateful Dead in internet-land, I would highly recommend the book [_Heads: a Biography of Psychedelic America_](http://www.amazon.com/Heads-A-Biography-Psychedelic-America/dp/0306822555) by Jesse Jarnow. Jesse is also responsible for a swell article that _Wired_ published called [_Call Them Hippies, But the Grateful Dead Were Tech Pioneers_](http://www.wired.com/2015/07/grateful-dead-fare-thee-well-tech-pioneers/).
 
 For the impatient, in a nutshell:
 
