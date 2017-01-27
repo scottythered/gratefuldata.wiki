@@ -12,7 +12,7 @@ Each of those lines of the array represent a metadata *element* which has a data
 
     value.parseJson()["Language"]
 
-Thus, the OMDB data is VERY uncomplicated. More complicated JSON would have more elements nested under each other. For example, asking the Google Maps API for data on the address of Rice University in Houston returns data nested like this:
+Thus, the OMDB data is not at all complicated. Complicated JSON would have more elements nested under each other. For example, asking the Google Maps API for data on the address of Rice University in Houston returns data nested like this:
 
 ![mod2](https://farm2.staticflickr.com/1592/24700439155_e98a2a0ef6_z.jpg)
 
