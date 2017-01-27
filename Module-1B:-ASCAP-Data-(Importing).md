@@ -10,10 +10,10 @@ Refine will automatically begin to parse the data, and will show you what your p
 
 ![Mod1](https://farm2.staticflickr.com/1709/24502244611_a761fecbe7_o.png)
 
-* In cases of messier or header-less data, this can be changed by editing the parsing settings, which are also auto-converting and storing certain kinds of dat, such as dates and blank cells:
+* In cases of messier or header-less data, this can be changed by editing the parsing settings, which are also auto-converting and storing certain kinds of data, such as dates and blank cells:
 
 ![Mod1](https://farm2.staticflickr.com/1648/24476206372_f2dbeaefae_o.png)  
 
 When you are satisfied with the parse settings, give your project a name and click 'Create Project'.
 
-Next >
+[Next >](https://github.com/scottythered/gratefuldata/wiki/Module-1C:-ASCAP-Data-(Setting-Up))
