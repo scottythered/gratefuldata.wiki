@@ -1,6 +1,6 @@
 Here's a question you might be thinking at this point: why did we do all of that?
 
-The obvious answer was to clean a set of messy data. In the state we've leftit, we can easily export it to other formats, or even share it with others as a Refine project.
+The obvious answer was to clean a set of messy data. In the state we've left it, we can easily export it to other formats, or even share it with others as a Refine project.
 
 ![Mod1](https://farm2.staticflickr.com/1468/24527935402_d0bba8022c_b.jpg)
 
