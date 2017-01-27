@@ -6,7 +6,9 @@ A RESTful API is an application program interface (API) that uses HTTP requests 
 
 ## IMDB
 
-The Internet Movie Database is one such source that really doesn't tie things up in a neat package for you. There are data exports, and while a lot of place go out of their way to advertise their APIs, IMDB does not. This chilly approach to data has led to a number of unofficial open-source APIs with "scraped" IMDB data -- some of which are of questionable legality. We will use the [Open Movie Database (OMDB)](http://www.omdbapi.com/) to get our data.
+The Internet Movie Database is one such source that really doesn't tie things up in a neat package for you. There are data exports, and while a lot of web sites go out of their way to advertise and document the use of their APIs, IMDB does not.
+
+This chilly approach to data has led to a number of unofficial open-source APIs with data "scraped" (harvested or extracted) from IMDB -- some of which are of questionable legality. We will use the [Open Movie Database (OMDB)](http://www.omdbapi.com/) to get our data.
 
 Note: the OMDB is not endorsed by or affiliated with IMDb. All of the content in their database is licensed under [CC-BY 4.0.](http://creativecommons.org/licenses/by/4.0/)
 
