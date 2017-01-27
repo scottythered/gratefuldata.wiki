@@ -60,11 +60,11 @@ The reconciliation process can take a long time, depending on your version of Re
 
 Create a text facet on the *Year* column of your IA Data project. Click on the entry for 1977, isolating our data to the year that some people consider almost a perfect year for Dead performances. ("It's as close to a flawless Grateful Dead tour as I've ever heard," [said](http://www.rollingstone.com/music/news/the-grateful-deads-greatest-year-20130626) archivist David Lemieux.)
 
-![mod3](https://farm2.staticflickr.com/1565/24135609133_5df67c7ec8_z.jpg)
+![mod4](https://farm2.staticflickr.com/1565/24135609133_5df67c7ec8_z.jpg)
 
 Click on the dropdown menu for the *Date* column and select *Reconcile* > *Start Reconciling*. In the 'Reconcile' window, click on the GratefulData RDF file we added. (Refine processing this file may take a minute or two.) When it's ready, be sure that Refine has chosen *skos:Concept* to reconcile against, and that the box for 'Auto-Match with High Confidence' is checked. Click start.
 
-![mod3](https://farm2.staticflickr.com/1715/24644643712_7b6dfe87f0_z.jpg)
+![mod5](https://farm2.staticflickr.com/1715/24644643712_7b6dfe87f0_z.jpg)
 
 The reconciliation process may take a while. When it's finished, move onward.
 
