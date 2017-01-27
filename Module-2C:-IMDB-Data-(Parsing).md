@@ -32,4 +32,4 @@ Let's try parsing our data for writers. On the JSON column, select *Edit Column*
 
 Now let's do the same for Directors and Actors. When finished, you should have three columns of parsed data.
 
-[Next >](https://github.com/scottythered/gratefuldata/wiki/Module-2D:-IMDB-Data-(Enriching-Using-Parsing))
+[Next >](https://github.com/scottythered/gratefuldata/wiki/Module-2D:-IMDB-Data-(Extending-and-Enriching-Data))
