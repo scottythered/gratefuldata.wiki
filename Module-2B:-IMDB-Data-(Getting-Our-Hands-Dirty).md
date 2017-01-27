@@ -35,11 +35,13 @@ Now that we know what the search will look like, we can build the GREL expressio
 
     'http://www.omdbapi.com/?t=' + escape(value, 'url') + '&y=&plot=full&r=json'
 
-The first and last part of the GREL expression are defined with single quotes, telling Refine that those won't change from search to search. Only the data in our column will change, represented by *value*. But because the title is being sent out as a URL, our title data needs to be encoded to URL so the API can understand it -- this is what *escape* is doing. When our data is encoded for URL, instead of:
+The first and last part of the GREL expression are defined with single quotes, telling Refine that those won't change from search to search. Only the data in our column will change, represented by *value*.
+
+But because the title is being sent out as a URL, our title data needs to be encoded so the API can understand it -- this is what *escape* is doing. When our data is encoded for URL, instead of:
 
     Peyote to LSD: A Psychedelic Odyssey
 
-...Refine will actually be sending:
+...Refine will actually be sending out this encoded version:
 
     Peyote+to+LSD%3A+A+Psychedelic+Odyssey
 
