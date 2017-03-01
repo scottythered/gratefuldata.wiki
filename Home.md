@@ -2,7 +2,7 @@
 
 Welcome to Grateful Data!
 
-Grateful Data isn't programming code (per se), but rather an online tutorial about data acquisition, cleaning and enriching with Open Refine, using publicly accessible data about the Grateful Dead for examples.
+Grateful Data isn't coding or programming (per se), but rather an online tutorial about data acquisition, cleaning, and enriching, using publicly accessible data about the Grateful Dead for examples.
 
 The program is broken up into three modules, the first being an introduction and the last being an advanced tutorial.
 
