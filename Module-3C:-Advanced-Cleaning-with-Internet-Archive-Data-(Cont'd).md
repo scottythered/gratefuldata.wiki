@@ -10,7 +10,8 @@ If we look at the description and title metadata, we can see why these IA shows 
 
     Grateful Dead Live at Studio (Terrapin Station Outtakes) 1977-02-20
 
-    "Tuning '77" - an audio supercut of an entire year of the Grateful Dead tuning their instruments on stage
+    "Tuning '77" - an audio supercut of an entire year of the Grateful
+    Dead tuning their instruments on stage
 
 Because these three don't fall into the purview of what we are trying to accomplish -- that is, matching live Dead concert dates to baseline data -- we are going to flag (or star) these three rows so that we can discount them from our data later.
 
