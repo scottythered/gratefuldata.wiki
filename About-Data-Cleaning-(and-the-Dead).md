@@ -16,6 +16,8 @@ Erhard Rahm and Hong Hai Do. "Data Cleaning: Problems and Current Approaches." U
 
 Ronald Cody. "Data Cleaning 101." Robert Wood Johnson Medical School, Piscataway, NJ. http://www.ats.ucla.edu/stat/sas/library/nesug99/ss123.pdf
 
+"Preparing Tabular Data For Description and Archiving." Research Data Management Service Group, Cornell University. https://data.research.cornell.edu/content/tabular-data
+
 ## Okay, So Why the Grateful Dead?
 
 To understand the importance of the Grateful Dead in internet-land, I would highly recommend the book [_Heads: a Biography of Psychedelic America_](http://www.amazon.com/Heads-A-Biography-Psychedelic-America/dp/0306822555) by Jesse Jarnow. Jesse is also responsible for a swell article that _Wired_ published called [_Call Them Hippies, But the Grateful Dead Were Tech Pioneers_](http://www.wired.com/2015/07/grateful-dead-fare-thee-well-tech-pioneers/).
