@@ -1,6 +1,6 @@
-Open Refine is an open source desktop application for data cleanup, transformation, extending, and linking to databases. It is similar to spreadsheet applications (and can work with spreadsheet file formats), but it behaves more like a database. Unlike spreadsheets, no formulas are stored in the cells; formulas are instead used to transform the data, using expressions written in Google Refine Expression Language (GREL), Python or Clojure.
+OpenRefine is an open source desktop application for data cleanup, transformation, extending, and linking to databases. It is similar to spreadsheet applications (and can work with spreadsheet file formats), but it behaves more like a database. Unlike spreadsheets, no formulas are stored in the cells; formulas are instead used to transform the data, using expressions written in Google Refine Expression Language (GREL), Python or Clojure.
 
-Open Refine started life as Freebase Gridworks. In 2010, it was renamed Google Refine. In 2012, original author David Huynh announced that Google would stop supporting the software. Since then, the code has been in transition to an open source version. Version 2.5, released in 2011 (as Google Refine), is the current stable version. Beta version 2.6 (branded as Open Refine) is available on GitHub, but has not been updated since 2013.
+OpenRefine started life as Freebase Gridworks. In 2010, it was renamed Google Refine. In 2012, original author David Huynh announced that Google would stop supporting the software. Since then, the code has been in transition to an open source version. Version 2.8, released in 2017, is the current stable version.
 
 For the sake of clarity, this tutorial will refer to the software as Refine.
 
@@ -16,4 +16,4 @@ Refine runs on port 3333 of your browser, so once the program is started, you sh
 
 As shown above, the start screen will allow you to create projects from known sources of information and file types, continue working on past projects, and import projects exported by others.
 
-Ready to get our hands dirty? [Our data is strong and it pushes us onwards...] (https://github.com/scottythered/gratefuldata/wiki/Module-1A:-ASCAP-Data-(an-Introduction-to-Data-Cleaning-and-Normalization))
+Ready to get our hands dirty? [Our data is strong and it pushes us onwards...](https://github.com/scottythered/gratefuldata/wiki/Module-1A:-ASCAP-Data-(an-Introduction-to-Data-Cleaning-and-Normalization))
