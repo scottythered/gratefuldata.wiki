@@ -10,4 +10,4 @@ Clicking on Jerry's name will bring you to his ASCAP repertory of 220 cataloged 
 
 ASCAP will ask you for a name, an email, and a reason why you want this data. Fill in your contact information and put down the reason as "Educational purposes." Momentarily, you will receive an email with the data attached as a comma-separated values (CSV) file.
 
-[Next >] (https://github.com/scottythered/gratefuldata/wiki/Module-1B:-ASCAP-Data-(Importing))
+[Next >](https://github.com/scottythered/gratefuldata/wiki/Module-1B:-ASCAP-Data-(Importing))
