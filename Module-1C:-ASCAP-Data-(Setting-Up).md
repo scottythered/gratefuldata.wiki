@@ -16,7 +16,7 @@ Now under 'Show As', we'll click on *Records*.
 
 Now, all of the data for each song is tethered to each other. This is important so that we don't lose the contextual metadata for each 'record'.
 
-You may have noticed that our original record number (222) doesn't match our new record number in Refine (213). What happened? The Garcia repertory includes 10 identically labelled works, entitled TWILIGHT ZONE CUES (THE) -- [musical cues and stings the band wrote and performed for the 1985 TV reboot] (http://www.allmusic.com/album/twilight-zone-vol-1-mw0001050745). Blank down has, well, blanked those identically titled records. This situation serves as a lesson in (a) the limitations of the work the Refine software can perform, as well as (b) the need for providing totally unique metadata to prevent cases such as this.
+You may have noticed that our original record number (222) doesn't match our new record number in Refine (213). What happened? The Garcia repertory includes 10 identically labelled works, entitled TWILIGHT ZONE CUES (THE) -- [musical cues and stings the band wrote and performed for the 1985 TV reboot](http://www.allmusic.com/album/twilight-zone-vol-1-mw0001050745). Blank down has, well, blanked those identically titled records. This situation serves as a lesson in (a) the limitations of the work the Refine software can perform, as well as (b) the need for providing totally unique metadata to prevent cases such as this.
 
 ### Let's Fix the 'Twilight Zone' Records
 
