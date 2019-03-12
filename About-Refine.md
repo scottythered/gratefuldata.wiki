@@ -1,6 +1,6 @@
 OpenRefine is an open source desktop application for data cleanup, transformation, extending, and linking to databases. It is similar to spreadsheet applications (and can work with spreadsheet file formats), but it behaves more like a database. Unlike spreadsheets, no formulas are stored in the cells; formulas are instead used to transform the data, using expressions written in Google Refine Expression Language (GREL), Python or Clojure.
 
-OpenRefine started life as Freebase Gridworks. In 2010, it was renamed Google Refine. In 2012, original author David Huynh announced that Google would stop supporting the software. Since then, the code has been in transition to an open source version. Version 2.8, released in 2017, is the current stable version.
+OpenRefine started life as Freebase Gridworks. In 2010, it was renamed Google Refine. In 2012, original author David Huynh announced that Google would stop supporting the software. Since then, the code has been in transition to an open source version. As of 2019, Version 3.1 is the current stable version.
 
 For the sake of clarity, this tutorial will refer to the software as Refine.
 
