@@ -6,11 +6,11 @@ But what if we didn't care about enriching data with URIs? What if we just cared
 
 ## The Internet Archive
 
-If you're reading through this because you're a Deadhead, then I don't need to explain the Internet Archive to you. For everyone else, read on.
+If you're a Deadhead, I probably don't need to explain the Internet Archive/Live Music Archive to you. For everyone else, read on!
 
-Created in 2004, the Internet Archive's Live Music Archive host thousands of audience and soundboard recordings of Grateful Dead concerts. The collection is a natural extension of [the band's openness to fans taping shows](http://www.nytimes.com/2015/07/06/arts/music/tapers-at-the-grateful-dead-concerts-spread-the-audio-sacrament.html). And after more than 10 years, the IA has posted 10,409 shows (as of February 2016). Of course, there is significant overlap as many different tapes exist for the same shows -- especially after 1984, the year the Dead officially sanctioned fan-taping in its own section.
+Created in 2004, the Internet Archive's Live Music Archive host thousands of audience and soundboard recordings of Grateful Dead concerts. The collection is a natural extension of [the band's openness to fans taping shows](http://www.nytimes.com/2015/07/06/arts/music/tapers-at-the-grateful-dead-concerts-spread-the-audio-sacrament.html). And after more than 10 years, the IA has posted 13,610 Grateful Dead recordings (as of March 2019). Of course, there is significant overlap as many different tapes exist for the same shows -- especially after 1984, the year the Dead officially sanctioned fan-taping in its own section.
 
-And as with the other collections of the Internet Archive, all of the metadata for these shows is searchable and downloadable through either their REST API or their [advanced search page](https://archive.org/advancedsearch.php). In the interest of saving time, I have acquired and downloaded information on  all of the 10,409 shows. The resulting data (which can be found in the file *IA-Data.csv*) contains the following Internet Archive metadata fields:
+And as with the other collections of the Internet Archive, all of the metadata for these shows is searchable and downloadable through either their REST API or their [advanced search page](https://archive.org/advancedsearch.php). In the interest of saving time, I have acquired and downloaded information on all of the LMA's Grateful Dead recordings (circa mid-2016). The resulting data (which can be found in the file *IA-Data.csv*) contains the following Internet Archive metadata fields:
 
     collection
     creator
