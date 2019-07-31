@@ -44,7 +44,7 @@ When you restart Refine, you'll see that another button is now at the top right-
 
 ![mod3](https://farm2.staticflickr.com/1489/24733473336_1e9609246a_z.jpg)
 
-In the window that shows up, select our SKOS RDF file from your local hard drive, and use the following parameters:
+In the window that shows up, select the SKOS/RDF file found in this GitHub repo (*dead-dates-skos.rdf*) and use the following parameters:
 
 - Name: Grateful Data
 - File Format: RDF/XML
