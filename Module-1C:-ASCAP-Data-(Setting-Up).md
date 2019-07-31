@@ -1,6 +1,6 @@
 Once your project is created, you will be taken to Refine's main interface. There's a lot going on here, but don't worry -- we're going to take things slowly. (I would suggest, however, you right away change the 'Show' command at the top of the screen from 5 rows to 50.)
 
-Right away, we see a couple of things that stand out. ASCAP's repertory search told us that there were 222 songs credited to Jerry Garcia, but our data has 1527 rows. Two things are happening here:
+Right away, we see a couple of things that stand out. ASCAP's repertory search told us that as of 2019, there is 262 songs credited to Jerry Garcia, but our data has 1719 rows. Two things are happening here:
 
 1) There's a lot of duplicate data in the TITLE column. This is due to ASCAP having multiple pieces of metadata for each song record.
 
@@ -16,7 +16,7 @@ Now under 'Show As', we'll click on *Records*.
 
 Now, all of the data for each song is tethered to each other. This is important so that we don't lose the contextual metadata for each 'record'.
 
-You may have noticed that our original record number (222) doesn't match our new record number in Refine (213). What happened? The Garcia repertory includes 10 identically labelled works, entitled TWILIGHT ZONE CUES (THE) -- [musical cues and stings the band wrote and performed for the 1985 TV reboot](http://www.allmusic.com/album/twilight-zone-vol-1-mw0001050745). Blank down has, well, blanked those identically titled records. This situation serves as a lesson in (a) the limitations of the work the Refine software can perform, as well as (b) the need for providing totally unique metadata to prevent cases such as this.
+You may have noticed that our original record number (262) doesn't match our new record number in Refine (240). What happened? The Garcia repertory includes 10 identically labelled works, entitled TWILIGHT ZONE CUES (THE) -- [musical cues and stings the band wrote and performed for the 1985 TV reboot](http://www.allmusic.com/album/twilight-zone-vol-1-mw0001050745). Blank down has, well, blanked those identically titled records. This situation serves as a lesson in (a) the limitations of the work the Refine software can perform, as well as (b) the need for providing totally unique metadata to prevent cases such as this.
 
 ### Let's Fix the 'Twilight Zone' Records
 
@@ -26,7 +26,7 @@ The first step is to isolate the records we want to work on. Click on the white 
 
 ![Mod1](https://farm2.staticflickr.com/1496/24594287955_507d82bbe7_o.png)
 
-You may have noticed that each row in the Refine interface begins with Star and Flag icons. Beginning with row 1235, click on the star icons, stopping at row 1242. We have starred all rows of the first of 10 Twilight Zone Cues records. (Note that each record begins with the row that contains the ASCAP share.)
+You may have noticed that each row in the Refine interface begins with Star and Flag icons. Beginning with row 1435, click on the star icons, stopping at row 1441. We have starred all rows of the first of 10 Twilight Zone Cues records. (Note that each record begins with the row that contains the ASCAP share.)
 
 ![Mod1](https://farm2.staticflickr.com/1627/23967487613_45443135e0_o.png)
 
