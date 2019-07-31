@@ -16,9 +16,9 @@ Click okay to see your data transform.
 
 Now let's try turning 'P' into Publisher:
 
-![MOD1](https://farm2.staticflickr.com/1676/24562196196_db8d7ce247_o.png)
+![MOD1](https://github.com/scottythered/gratefuldata/raw/master/img/ace_04.png)
 
-What happened? Refine can't distinguish between the solo 'P' and the P at the end of 'ASCAP'. So this won't work. Luckily, there's another way.
+Uh oh, what happened? Refine can't distinguish between the solo 'P' and the P at the end of 'ASCAP'. So this won't work. Luckily, there's another way.
 
 ## Facets
 
