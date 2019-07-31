@@ -20,7 +20,7 @@ You may have noticed that our original record number (262) doesn't match our new
 
 ### Let's Fix the Conflated Records
 
-One particular set of problem records are all entitled TWILIGHT ZONE CUES (THE) -- [musical cues and stings the band wrote and performed for the 1985 TV reboot](http://www.allmusic.com/album/twilight-zone-vol-1-mw0001050745). First, we need to undo the Blank Down. This is a very easy process: click the 'Undo/Redo' tab next to the 'Facet/Filter' tab on the upper lefthand side of the Refine interface. The tab logs every change you make to the data, no matter how miniscule. Click on log entry 0 ('Create Project'), which will take us to before anything was done to the data.
+One particular set of problem records are all entitled TWILIGHT ZONE CUES (THE) -- [musical cues and stings the band wrote and performed for the 1985 TV reboot](http://www.allmusic.com/album/twilight-zone-vol-1-mw0001050745). First, we need to undo the Blank Down. This is a very easy process: click the 'Undo/Redo' tab next to the 'Facet/Filter' tab on the upper lefthand side of the Refine interface. The tab logs every change you make to the data, no matter how minuscule. Click on log entry 0 ('Create Project'), which will take us to before anything was done to the data.
 
 The first step is to isolate the records we want to work on. Click on the white dropdown box in the column header of 'Title' and select *Text Filter*. The Refine interface will be limited to the column data that matches what we enter here. Type in "TWILIGHT ZONE CUES (THE)".
 
@@ -28,7 +28,7 @@ The first step is to isolate the records we want to work on. Click on the white 
 
 You may have noticed that each row in the Refine interface begins with Star and Flag icons. Beginning with row 1435, click on the star icons, stopping at row 1441. We have starred all rows of the first Twilight Zone Cues record. (Note that each record begins with *ASCAP* in the **RoleType** column and *Total Current ASCAP Share* in the **Name** column.)
 
-![Mod1](https://farm2.staticflickr.com/1627/23967487613_45443135e0_o.png)
+![Mod1](https://github.com/scottythered/gratefuldata/raw/master/img/ace_03.png)
 
 In the dropdown menu for the first column ('All'), select *Facet* > *Facet By Star*.
 
