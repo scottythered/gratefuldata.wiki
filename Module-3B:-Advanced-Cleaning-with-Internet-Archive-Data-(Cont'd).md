@@ -38,7 +38,7 @@ Using the above template, the entire data file from Joe was encoded as a SKOS-RD
 
 ## Adding the RDF Extension to Refine
 
-To be able to use our new SKOS-RDF file, we'll need to add another open source extension to Refine. This one can be downloaded [here](https://github.com/stkenny/grefine-rdf-extension). Follow the directions to install the extension.
+To be able to use our new SKOS-RDF file, we'll need to add another open source extension to Refine. This one can be downloaded [here](https://github.com/stkenny/grefine-rdf-extension). First [download the extension for your specific Refine version](https://github.com/stkenny/grefine-rdf-extension#download-latest-release-v111), then follow the directions to [install the extension from a compiled release](https://github.com/stkenny/grefine-rdf-extension#from-compiled-release).
 
 When you restart Refine, you'll see that another button is now at the top right-hand corner. Click it. Select *Add Reconciliation Service* > *Based on RDF File*.
 
