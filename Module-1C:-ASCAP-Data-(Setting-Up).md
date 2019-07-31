@@ -16,17 +16,17 @@ Now under 'Show As', we'll click on *Records*.
 
 Now, all of the data for each song is tethered to each other. This is important so that we don't lose the contextual metadata for each 'record'.
 
-You may have noticed that our original record number (262) doesn't match our new record number in Refine (240). What happened? The Garcia repertory includes 10 identically labelled works, entitled TWILIGHT ZONE CUES (THE) -- [musical cues and stings the band wrote and performed for the 1985 TV reboot](http://www.allmusic.com/album/twilight-zone-vol-1-mw0001050745). Blank down has, well, blanked those identically titled records. This situation serves as a lesson in (a) the limitations of the work the Refine software can perform, as well as (b) the need for providing totally unique metadata to prevent cases such as this.
+You may have noticed that our original record number (262) doesn't match our new record number in Refine (240). What happened? The Garcia repertory includes a number of identically labelled works. Blank down has, well, blanked those identically titled records. This situation serves as a lesson in (a) the limitations of the work the Refine software can perform, as well as (b) the need for providing totally unique metadata to prevent cases such as this.
 
-### Let's Fix the 'Twilight Zone' Records
+### Let's Fix the Conflated Records
 
-We can slightly remedy this issue with the Twilight Zone records. First, we need to undo the Blank Down. This is a very easy process: click the 'Undo/Redo' tab next to the 'Facet/Filter' tab on the upper lefthand side of the Refine interface. The tab logs every change you make to the data, no matter how miniscule. Click on log entry 0 ('Create Project'), which will take us to before anything was done to the data.
+One particular set of problem records are all entitled TWILIGHT ZONE CUES (THE) -- [musical cues and stings the band wrote and performed for the 1985 TV reboot](http://www.allmusic.com/album/twilight-zone-vol-1-mw0001050745). First, we need to undo the Blank Down. This is a very easy process: click the 'Undo/Redo' tab next to the 'Facet/Filter' tab on the upper lefthand side of the Refine interface. The tab logs every change you make to the data, no matter how miniscule. Click on log entry 0 ('Create Project'), which will take us to before anything was done to the data.
 
 The first step is to isolate the records we want to work on. Click on the white dropdown box in the column header of 'Title' and select *Text Filter*. The Refine interface will be limited to the column data that matches what we enter here. Type in "TWILIGHT ZONE CUES (THE)".
 
 ![Mod1](https://farm2.staticflickr.com/1496/24594287955_507d82bbe7_o.png)
 
-You may have noticed that each row in the Refine interface begins with Star and Flag icons. Beginning with row 1435, click on the star icons, stopping at row 1441. We have starred all rows of the first of 10 Twilight Zone Cues records. (Note that each record begins with the row that contains the ASCAP share.)
+You may have noticed that each row in the Refine interface begins with Star and Flag icons. Beginning with row 1435, click on the star icons, stopping at row 1441. We have starred all rows of the first Twilight Zone Cues record. (Note that each record begins with *ASCAP* in the **RoleType** column and *Total Current ASCAP Share* in the **Name** column.)
 
 ![Mod1](https://farm2.staticflickr.com/1627/23967487613_45443135e0_o.png)
 
@@ -48,6 +48,8 @@ Facets can also allow you to edit large amounts of data. We'll go over this agai
 
 You have now changed all headings in that record. Close the 'Title' text facet and un-star the rows you just changed. Repeat the process until you have changed the rest of the records to "TWILIGHT ZONE CUES (THE) (2)" through "TWILIGHT ZONE CUES (THE) (10)".
 
-Once these are changed, we can Blank Down the 'Title' column with confidence. We are now back to 222 records.
+Once these are changed, we can Blank Down the 'Title' column and switch to Records view, but we're still not back to 262 records! That means there's still more conflated records affected by the Blank Down command. Starting at the first page of rows, use the **Next** and **Previous** links in the upper right-hand corner to track through each page of rows to find the other records that need to be differentiated.
+
+If this sounds time-consuming and aggravating, that's because it is! Welcome to the world of data-cleaning!
 
 [Next >](https://github.com/scottythered/gratefuldata/wiki/Module-1D:-ASCAP-Data-(Cleaning))
