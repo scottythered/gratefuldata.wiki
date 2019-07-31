@@ -16,7 +16,7 @@ Right now, we have static data in the actor, director, and writer columns, so le
 
 ## Named Entity Recognition
 
-## *NOTE: if you're using OpenRefine 3.0 or later, skip this section, as the Named Entity Recognition extension will not run with newer Refine builds.*
+### *NOTE: if you're using OpenRefine 3.0 or later, skip this section, as the Named Entity Recognition extension will not run with newer Refine builds.*
 
 One would think that we would start with the *Reconciliation* function that can be found in the column dropdowns. Right? Well, not really. We're going to start by installing an open-source extension that will analyze our data using [named-entity recognition](https://en.wikipedia.org/wiki/Named-entity_recognition).
 
