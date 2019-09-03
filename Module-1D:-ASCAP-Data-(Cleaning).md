@@ -34,11 +34,9 @@ In the text box, remove 'P' and type 'Publisher'. Click apply. The text is now t
 
 ## Copying Data
 
-Let's try using facets to move data around. First, let's create two new columns. On the Column dropdown menu, select *Edit Column* > *Add Column Based on This Column*. Keep the Expression section completely empty, and add two new columns named 'Writers' and 'Publishers'.
+Let's try moving some data around. If you click on the the dropdown menu of any particular column, under the *Edit Column* menu, you'll see *Add Column Based on This Column*, but not a command to add a new, blank column; that's because Refine isn't usually used for creating new data inside of a project. But we can work around this! Go to the column dropdown menu of the **Name** column and select *Edit Column* > *Add Column Based on This Column*. Type the word *null* into the Expression box, and title this new column 'Writers'. Repeat the same task, except title the second column 'Publishers'. Voila -- new empty columns!
 
-![Mod1](https://farm2.staticflickr.com/1628/24565049316_5c6f250010_o.png)
-
-(While we're at it, the 'Notes' column is completely empty and can be removed -- select *Edit Column* > *Remove This Column*.)
+![Mod1](https://github.com/scottythered/gratefuldata/blob/master/img/ace_05.png)
 
 Next, we will need to change the view from 'Show As Records' to 'Show As Rows'.
 
